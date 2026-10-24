@@ -1,4 +1,3 @@
-tap "buo/cask-upgrade"
 # Search tool like grep, but optimized for programmers
 brew "ack"
 # Official Amazon AWS command-line interface
@@ -23,8 +22,6 @@ brew "findutils"
 brew "gawk"
 # GNU compiler collection
 brew "gcc"
-# Portable Foreign Function Interface library
-brew "libffi"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
@@ -35,10 +32,14 @@ brew "gnu-sed"
 brew "go"
 # Improved top (interactive process viewer)
 brew "htop"
+# TIFF library and utilities
+brew "libtiff"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Kubernetes command-line interface
-brew "kubernetes-cli", link: false
+brew "kubernetes-cli"
+# Portable Foreign Function Interface library
+brew "libffi"
 # Development kit for the Java programming language
 brew "openjdk"
 # Java-based project management
@@ -49,6 +50,8 @@ brew "moreutils"
 brew "nmap"
 # Manage multiple Node.js versions
 brew "nvm"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # 7-Zip (high compression file archiver) implementation
 brew "p7zip"
 # Execute binaries from Python packages in isolated environments
@@ -105,14 +108,16 @@ cask "ngrok"
 cask "ollama-app"
 # Finds large, unwanted files and deletes them
 cask "omnidisksweeper"
+# Collaboration platform for API development
+cask "postman"
 # Team communication and collaboration software
 cask "slack"
+# 3D printer and slicing GUI
+cask "ultimaker-cura"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player
 cask "vlc"
-# Remote desktop application focusing on security
-cask "vnc-viewer"
 # Open-source version of the X.Org X Window System
 cask "xquartz"
 # Video communication and virtual meeting platform
