@@ -102,8 +102,6 @@ cask "libreoffice"
 cask "microsoft-auto-update"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
-# Get up and running with large language models locally
-cask "ollama-app"
 # Finds large, unwanted files and deletes them
 cask "omnidisksweeper"
 # Collaboration platform for API development
